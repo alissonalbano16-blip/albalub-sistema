@@ -1,0 +1,58 @@
+[
+ {
+  "text": " Que",
+  "startMs": 5500,
+  "endMs": 5740,
+  "timestampMs": 5620,
+  "confidence": 0.053
+ },
+ {
+  "text": " top,",
+  "startMs": 5740,
+  "endMs": 5880,
+  "timestampMs": 5810,
+  "confidence": 0.699
+ },
+ {
+  "text": " meu",
+  "startMs": 5960,
+  "endMs": 6040,
+  "timestampMs": 6000,
+  "confidence": 0.108
+ },
+ {
+  "text": " querido,",
+  "startMs": 6040,
+  "endMs": 6180,
+  "timestampMs": 6110,
+  "confidence": 0.55
+ },
+ {
+  "text": " as",
+  "startMs": 6280,
+  "endMs": 6280,
+  "timestampMs": 6280,
+  "confidence": 0.733
+ },
+ {
+  "text": " piscininhas.",
+  "startMs": 6280,
+  "endMs": 6720,
+  "timestampMs": 6500,
+  "confidence": 0.92
+ },
+ {
+  "text": " Viu",
+  "startMs": 10200,
+  "endMs": 10280,
+  "timestampMs": 10240,
+  "confidence": 0.496
+ },
+ {
+  "text": " não?",
+  "startMs": 10280,
+  "endMs": 10380,
+  "timestampMs": 10330,
+  "confidence": 0.645
+ }
+]
