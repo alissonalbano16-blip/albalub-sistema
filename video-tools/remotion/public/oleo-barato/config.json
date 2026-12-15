@@ -24,7 +24,8 @@
           "box": true
         }
       ],
-      "pulseAt": 3.0
+      "pulseAt": 3.0,
+      "top": 1000
     },
     {
       "type": "emoji",

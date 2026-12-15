@@ -19,6 +19,7 @@ export type Overlay = Base &
         stamp?: string;
         stampAt?: number;
         pulseAt?: number;
+        top?: number; // altura do topo do título (padrão 150)
       }
     | { type: "roadmap"; text: string }
     | { type: "stage"; num: number; total: number; title: string }
@@ -885,7 +886,7 @@ const Destaque: React.FC<{ text: string; cor?: string }> = ({ text, cor = COLORS
   </>
 );
 
-const Headline: React.FC<Extract<Overlay, { type: "headline" }>> = ({ lines, side, centerAt, stamp, stampAt, pulseAt }) => {
+const Headline: React.FC<Extract<Overlay, { type: "headline" }>> = ({ lines, side, centerAt, stamp, stampAt, pulseAt, top = 150 }) => {
   const { frame, fps, t } = useT();
   const saida = useSaida(8);
   const lado = side === "right" ? 1 : 0;
@@ -909,7 +910,7 @@ const Headline: React.FC<Extract<Overlay, { type: "headline" }>> = ({ lines, sid
       <AbsoluteFill
         style={{
           opacity: fundo,
-          background: `radial-gradient(ellipse 620px 360px at ${x}px 300px, rgba(0,0,0,0.6), rgba(0,0,0,0) 100%)`,
+          background: `radial-gradient(ellipse 620px 360px at ${x}px 300px, rgba(0,0,0,0.6), rgba(0,0,0,0) 100%)`.replace("300px", `${top + 150}px`),
         }}
       />
 
@@ -917,7 +918,7 @@ const Headline: React.FC<Extract<Overlay, { type: "headline" }>> = ({ lines, sid
         style={{
           position: "absolute",
           left: x,
-          top: 150,
+          top,
           transform: `translateX(-50%) scale(${escala})`,
           transformOrigin: "50% 0",
           display: "flex",
