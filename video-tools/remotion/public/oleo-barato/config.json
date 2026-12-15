@@ -1,0 +1,146 @@
+{
+  "video": "oleo-barato/video.mp4",
+  "captions": "oleo-barato/captions.json",
+  "durationSec": 36.5,
+  "overlays": [
+    {
+      "type": "leak",
+      "start": 0,
+      "end": 1.1,
+      "seed": 1
+    },
+    {
+      "type": "headline",
+      "start": 1.2,
+      "end": 6.1,
+      "lines": [
+        {
+          "text": "TROCA DE ÓLEO",
+          "at": 1.4
+        },
+        {
+          "text": "É TUDO IGUAL?",
+          "at": 2.1,
+          "box": true
+        }
+      ],
+      "pulseAt": 3.0
+    },
+    {
+      "type": "emoji",
+      "start": 3.6,
+      "end": 5.8,
+      "name": "thinking",
+      "pos": "right"
+    },
+    {
+      "type": "leak",
+      "start": 14.3,
+      "end": 15.4,
+      "seed": 4
+    },
+    {
+      "type": "headline",
+      "start": 14.8,
+      "end": 20.6,
+      "lines": [
+        {
+          "text": "COPINHO DO FILTRO",
+          "at": 0.3
+        },
+        {
+          "text": "ESPANADO 2X",
+          "at": 2.0,
+          "box": true
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "start": 23.5,
+      "end": 26.3,
+      "text": "NEM COM BRAÇO DE FORÇA"
+    },
+    {
+      "type": "emoji",
+      "start": 26.4,
+      "end": 29.0,
+      "name": "mindblown",
+      "pos": "right"
+    },
+    {
+      "type": "leak",
+      "start": 33.0,
+      "end": 34.1,
+      "seed": 6
+    },
+    {
+      "type": "headline",
+      "start": 33.2,
+      "end": 36.5,
+      "lines": [
+        {
+          "text": "ESPECIALISTA",
+          "at": 0.1
+        },
+        {
+          "text": "EM ÓLEO?",
+          "at": 0.5
+        },
+        {
+          "text": "CHAMA NA ALBA",
+          "at": 2.3,
+          "box": true
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "start": 8.6,
+      "end": 14.2,
+      "motion": "options",
+      "header": "mesmo motor da Rampage:",
+      "headerIcon": "zap",
+      "items": [
+        {
+          "icon": "check",
+          "title": "Toro Diesel",
+          "sub": "Fiat",
+          "at": 11.2
+        },
+        {
+          "icon": "check",
+          "title": "Renegade",
+          "sub": "Jeep",
+          "at": 12.4
+        },
+        {
+          "icon": "check",
+          "title": "Compass Diesel",
+          "sub": "Jeep",
+          "at": 12.9
+        }
+      ]
+    },
+    {
+      "start": 29.4,
+      "end": 33.0,
+      "layout": "full",
+      "motion": "statement",
+      "icon": "dollar",
+      "iconAt": 29.6,
+      "lines": [
+        {
+          "text": "o barato",
+          "at": 31.9
+        },
+        {
+          "text": "sai caro",
+          "at": 32.3,
+          "accent": true
+        }
+      ]
+    }
+  ]
+}
